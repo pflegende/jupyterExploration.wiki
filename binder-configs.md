@@ -24,12 +24,25 @@ requirements.txt a list of Python packages
 
 ## apt.txt
 
-only the package name (not: "apt install" or something this)
+add only the package name (not: "apt install" or something this)
 base image used is usually the latest released version of Ubuntu
+
+e.g.
+
+file apt.txt:
+```
+tmux
+```
+
 
 ## postBuild
 
 first line is #!/bin/bash
+
+You should include set -e or the equivalent at the start of the script to avoid errors being silently ignored.
+
+An example use-case of postBuild file is JupyterLab’s demo on mybinder.org. It uses a postBuild file in a folder called binder to prepare their demo for binder. -> https://github.com/jupyterlab/jupyterlab-demo/blob/master/binder/postBuild
+
 
 ## runtime.txt
 
