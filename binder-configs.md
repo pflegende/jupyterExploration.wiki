@@ -15,12 +15,24 @@ Wenn sowohl PIPFILE als auch PIPFILE.LOCK von REPO2Docker gefunden werden, wird 
 setup.py by running pip ....
 
 
+## [<<<< may be something for julia and R <<<<<](https://mybinder.readthedocs.io/en/latest/using/config_files.html)
+
+
 ## requirements.txt
 
 requirements.txt a list of Python packages 
 
 ## apt.txt
 
+only the package name (not: "apt install" or something this)
+base image used is usually the latest released version of Ubuntu
+
+## postBuild
+
+first line is #!/bin/bash
+
 ## runtime.txt
+
+???
 
 
