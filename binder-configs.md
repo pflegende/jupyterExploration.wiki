@@ -42,6 +42,27 @@ From this point, you can start adding files, installing packages, etc.
 
 https://github.com/jupyterhub/repo2docker
 
+### conda environment.yml
+https://github.com/binder-examples/conda/blob/master/environment.yml
+
+```
+name: example-environment
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - psutil
+  - toolz
+  - matplotlib
+  - dill
+  - pandas
+  - partd
+  - bokeh
+  - dask
+
+```
+© 2021 GitHub, Inc.
+
 
 
 ## PIPFILE als auch PIPFILE.LOCK
@@ -60,7 +81,9 @@ setup.py by running pip ....
 
 ## requirements.txt
 
-requirements.txt a list of Python packages 
+requirements.txt defines a list of Python packages 
+
+### e.g. jupyter-extension
 
 https://github.com/binder-examples/jupyter-extension :
 ```
@@ -69,7 +92,17 @@ matplotlib
 ipywidgets
 jupyter_contrib_nbextensions
 ```
-needs  a postBuild file to enable it:`postBuild (ext)`
+this needs  a postBuild file to enable it: see -> `postBuild (ext)`
+
+### getting data
+https://github.com/binder-examples/getting-data
+
+```
+matplotlib
+scikit-image
+https://github.com/betatim/rio-tiler/archive/0cbe4ecbc638ec6d7136ab1ffa50f2b9fb48bbd8.zip
+rasterio
+```
 
 ## apt.txt
 
