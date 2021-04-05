@@ -100,7 +100,7 @@ Wenn sowohl PIPFILE als auch PIPFILE.LOCK von REPO2Docker gefunden werden, wird 
 setup.py by running pip ....
 ??? https://github.com/jupyterhub/repo2docker/blob/master/repo2docker/buildpacks/pipfile/__init__.py ???
 
-## [<<<< may be something for julia and R <<<<<](https://mybinder.readthedocs.io/en/latest/using/config_files.html)
+## [<<<< may be something special for julia and R <<<<<](https://mybinder.readthedocs.io/en/latest/using/config_files.html)
 
 
 ## requirements.txt
