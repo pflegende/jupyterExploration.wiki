@@ -12,6 +12,9 @@ also:
 https://repo2docker.readthedocs.io/en/latest/config_files.html
 
 also:
+e.g. https://github.com/binder-examples/jupyter-stacks-datascience
+
+also:
 https://github.com/binder-examples/minimal-dockerfile
 
 ```
@@ -63,6 +66,25 @@ dependencies:
 ```
 © 2021 GitHub, Inc.
 
+### conda-pip
+https://github.com/binder-examples/python-conda_pip/blob/master/environment.yml
+
+If you use environment.yml, then Binder will use a Miniconda distribution to install your packages. However, you may still want to use pip. In this case, you should not use a requirements.txt file, but instead use a - pip section in environment.yml. This repository is an example of how to construct your environment.yml file to accomplish this.
+
+```
+name: example-environment
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - numpy
+  - pip
+  - pip:
+    - nbgitpuller
+    - sphinx-gallery
+    - pandas
+    - matplotlib
+```
 
 
 ## PIPFILE als auch PIPFILE.LOCK
@@ -71,10 +93,12 @@ PIPFILE als auch PIPFILE.LOCK
 
 Wenn sowohl PIPFILE als auch PIPFILE.LOCK von REPO2Docker gefunden werden, wird der erstere zugunsten der Sperrdatei ignoriert. Beachten Sie auch, dass diese Dateien Pakete und Entwicklungspakete unterscheiden, und Repo2Docker installiert beide Arten.
 
+???  ???
+
 ## setup.py
 
 setup.py by running pip ....
-
+??? https://github.com/jupyterhub/repo2docker/blob/master/repo2docker/buildpacks/pipfile/__init__.py ???
 
 ## [<<<< may be something for julia and R <<<<<](https://mybinder.readthedocs.io/en/latest/using/config_files.html)
 
