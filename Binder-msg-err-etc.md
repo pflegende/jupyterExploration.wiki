@@ -1,8 +1,31 @@
-apt.txt
- nextcloud
- snap
+## Binder dont want nextcloud
 
-nextcloud wird als nicht vorhd. 
+
+apt.txt
+```
+tmux
+nextcloud
+snap
+```
+
+nextcloud wird als nicht vorhd. :
+
+`Unable to locate package nextcloud`
+
+
+```
+Step 38/48 : RUN apt-get -qq update && apt-get install --yes --no-install-recommends nextcloud snap tmux && apt-get -qq purge && apt-get -qq clean && rm -rf /var/lib/apt/lists/*
+ ---> Running in b3bb53eb16c6
+Reading package lists...
+Building dependency tree...
+**Reading state information...**
+**E: Unable to locate package nextcloud**
+Removing intermediate container b3bb53eb16c6
+The command '/bin/sh -c apt-get -qq update && apt-get install --yes --no-install-recommends nextcloud snap tmux && apt-get -qq purge && apt-get -qq clean && rm -rf /var/lib/apt/lists/*' returned a non-zero code: 100
+```
+
+
+### complete binder log:
 
 ```
 Waiting for build to start...
