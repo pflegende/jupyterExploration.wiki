@@ -1,3 +1,34 @@
+### R 
+
+forked from
+https://github.com/binder-examples/r
+
+mostly relevant:
+
+"one more thing" for ipynb 
+the file:
+`install.R`
+```
+install.packages("tidyverse")
+install.packages("rmarkdown")
+install.packages("httr")
+install.packages("shinydashboard")
+install.packages('leaflet')
+```
+
+add from 
+https://github.com/CharlotteJana/pdmpsim
+the prelimarations for `pdmpsim` :
+
+```
+# install.packages("devtools")
+devtools::install_github("CharlotteJana/pdmpsim")
+```
+to this file:
+`install.R`
+
+
+---
 
 ### some tool for syncing jupyter2gh
 
